@@ -29,7 +29,7 @@ Most of the xml tags are described in the [http://rgg.r-forge.r-project.org/docs
  <panellistbox/>
 It's options are the the standard ones.
 
-[[File:Knime_panellistbox.png|center|thumb|400px|panellistbox]]
+[[http://idisk-srv1.mpi-cbg.de/knime/github-wiki/images/Knime_panellistbox.png]]
 
 
 ===Key words (column chooser) ===

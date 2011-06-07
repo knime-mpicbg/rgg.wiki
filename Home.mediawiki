@@ -95,5 +95,3 @@ If the node throws error messages this is a way to localize the error:
 # Now you should see pure script code (no xml) where all the xml-stuff has been replaced by the inputs from the dialog.
 # copy paste this code into the console started by the "Open In *" node and see if it executes.
 # Once sources of errors are detected, the "Edit Template" button can be used to modify and test further.
-
-[[Category:Knime Tools Public]]

@@ -79,8 +79,10 @@ Script Editor tab of the R-plot node configuration dialog
 <br>
 
 ==How to Develop a template?==
-[[File:Python-integration_example-workflow.png|thumb|right|400px]]
 The KNIME team host a server with [http://knime.org/example-workflows example workflows]. When connected in the group "99_Community" you can find R-Scripting, Python-Scripting or R-Scripting workflows. Downloading one of those gives you the bases to work through the instructions bellow.
+
+[[http://idisk-srv1.mpi-cbg.de/knime/github-wiki/images/Python-integration_example-workflow.png|frame|alig=center]]
+
 # open a workflow containing some example data
 # get the "Open in *" node from the node repository and and connect it with the node delivering the test data.
 # Execution of the "Open in *" node should open a console of the scripting language framework.

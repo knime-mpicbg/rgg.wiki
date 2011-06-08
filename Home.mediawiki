@@ -29,7 +29,7 @@ Most of the xml tags are described in the [http://rgg.r-forge.r-project.org/docs
  <panellistbox/>
 It's options are the the standard ones.
 
-[[http://idisk-srv1.mpi-cbg.de/knime/github-wiki/images/Knime_panellistbox.png|align=center]]
+[[http://idisk-srv1.mpi-cbg.de/knime/github-wiki-images/Knime_panellistbox.png|align=center]]
 
 
 ===Key words (column chooser) ===
@@ -64,15 +64,15 @@ embedding one of the following keywords in the template allows referring to diff
 === Template example ===
 Bellow is a simple example of a R-template and the resulting configuration dialog. Once the template is written and referenced in the KNIME preferences of your KNIME installation (Preferences > KNIME > R-Scripting), the template is loaded when the Plot node is dragged from the node repository to the workbench.
 
-[[http://idisk-srv1.mpi-cbg.de/knime/github-wiki/images/Rgg_r-template-example.png|align=center|frame]]<br>
+[[http://idisk-srv1.mpi-cbg.de/knime/github-wiki-images/Rgg_r-template-example.png|align=center|frame]]<br>
 screenshot of a rgg template file partitioned with colored rectangles: red: rgg-tags, blue: configuration dialog, green: script
 
 <br>
-[[http://idisk-srv1.mpi-cbg.de/knime/github-wiki/images/Rgg_r-template-example_template-tab.png|align=center|size="300px"]]<br>
+[[http://idisk-srv1.mpi-cbg.de/knime/github-wiki-images/Rgg_r-template-example_template-tab.png|align=center|size="300px"]]<br>
 template tab of the R-plot node configuration dialog
 
 <br>
-[[http://idisk-srv1.mpi-cbg.de/knime/github-wiki/images/Rgg_r-template-example_config-dialog.png|align=center|size=300px]]<br>
+[[http://idisk-srv1.mpi-cbg.de/knime/github-wiki-images/Rgg_r-template-example_config-dialog.png|align=center|size=300px]]<br>
 Script Editor tab of the R-plot node configuration dialog
 
 <br>
@@ -81,7 +81,7 @@ Script Editor tab of the R-plot node configuration dialog
 ==How to Develop a template?==
 The KNIME team host a server with [http://knime.org/example-workflows example workflows]. When connected in the group "99_Community" you can find R-Scripting, Python-Scripting or R-Scripting workflows. Downloading one of those gives you the bases to work through the instructions bellow.
 
-[[http://idisk-srv1.mpi-cbg.de/knime/github-wiki/images/Python-integration_example-workflow.png|frame|alig=center]]
+[[http://idisk-srv1.mpi-cbg.de/knime/github-wiki-images/Python-integration_example-workflow.png|frame|alig=center]]
 
 # open a workflow containing some example data
 # get the "Open in *" node from the node repository and and connect it with the node delivering the test data.

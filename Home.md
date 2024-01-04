@@ -13,6 +13,13 @@
 | *Panellistbox* | :heavy_check_mark: | ![panellistbox](https://github.com/knime-mpicbg/rgg/assets/740926/e5260c04-72eb-42bc-8ce6-e8ae0c05a2fb) | `panellistboxValues = c(<panellistbox label="twopanellistbox" items="item 1,item 2,item 3"/>)` |
 | *Vector* |  :heavy_check_mark: | ![vector](https://github.com/knime-mpicbg/rgg/assets/740926/4ca6f631-49a7-4147-9834-648dd0a60a36) | `<vector var="vectorValue" label="Vector" size="2"/>` |
 
+# Static Components
+
 
 # Layout Components 
-
+| Element || Description | Minimal Example RGG-Code |
+| ---- | ---- | ---- | ---- |
+| *Gaprow* | :heavy_check_mark: | row gap with adjustable height | `<gaprow/>` |
+| *Group* | :heavy_check_mark: | group components | `<group></group>` |
+| *Horizontalbox* | :heavy_check_mark: | contained components are aligned horizontally | `<hbox></hbox>` |
+| *Verticalbox* | :heavy_check_mark: | contained components are aligned vertically | `<vbox></vbox>` |

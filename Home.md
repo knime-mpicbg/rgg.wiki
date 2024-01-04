@@ -1,11 +1,18 @@
 # Components providing Input
 
-| Element | Screenshot | Minimal Example RGG-Code |
-| ---- | ---- | ---- |
-| *Bool* | no GUI | `<bool var="booleanValue"/>` |
-| *Checkbox* :heavy_check_mark: |![checkbox](https://github.com/knime-mpicbg/rgg/assets/740926/1590f6bc-966d-44ec-af4c-e141634bd352)|`<checkbox var="checkboxValue" label="Checkbox"/>`|
-| *Combobox* :heavy_check_mark: | ![combobox](https://github.com/knime-mpicbg/rgg/assets/740926/019e56dc-1f05-4f7c-a09b-004169ff60dc)| `<combobox var="comboboxValue" label="Combobbox" items="item 1,item2,item 3"/>` |
-
+| Element || Screenshot | Minimal Example RGG-Code |
+| ---- | ---- | ---- | ---- |
+| *Bool* || no GUI | `<bool var="booleanValue"/>` |
+| *Checkbox* | :heavy_check_mark:| ![checkbox](https://github.com/knime-mpicbg/rgg/assets/740926/1590f6bc-966d-44ec-af4c-e141634bd352)|`<checkbox var="checkboxValue" label="Checkbox"/>`|
+| *Combobox*  | :heavy_check_mark:|![combobox](https://github.com/knime-mpicbg/rgg/assets/740926/019e56dc-1f05-4f7c-a09b-004169ff60dc)| `<combobox var="comboboxValue" label="Combobbox" items="item 1,item2,item 3"/>` |
+| *Filechooser* || ![filechooser](https://github.com/knime-mpicbg/rgg/assets/740926/dad9490d-94c0-43df-aea9-70dc6e66e27c) | `<filechooser var="selectedFile" label="Filechooser"/>` |
+| *Listbox* | :heavy_check_mark:|![listbox](https://github.com/knime-mpicbg/rgg/assets/740926/14f22f50-18ba-4c26-83c6-07873077b282) | `listboxValues = c(<listbox label="Listbox" items="item 1,item 2,item 3"/>)` |
+| *Radiobutton* || ![radiobutton](https://github.com/knime-mpicbg/rgg/assets/740926/25aec653-376b-4062-948f-577d881fd8fd) | `<radiobutton var="radioValue1" label="option 1" button-group="bg"/><radiobutton var="radioValue2" label="option 2" button-group="bg"/><radiobutton var="radioValue3" label="option 3" button-group="bg"/>` |
+| *Slider* || ![slider](https://github.com/knime-mpicbg/rgg/assets/740926/6d48a2bd-7a72-4259-8698-dd486ed4bbeb) | `<slider var="sliderValue" label="Slider"/>` |
+| *Textfield* | :heavy_check_mark: | ![textfield](https://github.com/knime-mpicbg/rgg/assets/740926/8486ecc4-af87-4d4b-aa75-1da8759cfba6) | `<textfield var="textfieldValue" label="Textfield"/>` |
+| *Panellistbox* | :heavy_check_mark: | ![panellistbox](https://github.com/knime-mpicbg/rgg/assets/740926/e5260c04-72eb-42bc-8ce6-e8ae0c05a2fb) | `panellistboxValues = c(<panellistbox label="twopanellistbox" items="item 1,item 2,item 3"/>)` |
+| *Vector* |  :heavy_check_mark: | ![vector](https://github.com/knime-mpicbg/rgg/assets/740926/4ca6f631-49a7-4147-9834-648dd0a60a36) | `<vector var="vectorValue" label="Vector" size="2"/>` |
 
 
 # Layout Components 
+

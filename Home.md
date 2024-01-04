@@ -15,6 +15,14 @@
 
 # Static Components
 
+| Element || Screenshot | Minimal Example RGG-Code |
+| ---- | ---- | ---- | ---- |
+| *H1...H6* | :heavy_check_mark: | ![heading](https://github.com/knime-mpicbg/rgg/assets/740926/56efdaa5-13cc-4df3-b133-b6175faa10aa) | `<h1 text="RGG Elements"/>` |
+| *Img* ||| `<img src="exampleImage.png"/>` |
+| *Label* ||||
+| *Labelarea* | :heavy_check_mark: | ![labelarea](https://github.com/knime-mpicbg/rgg/assets/740926/7a747cbe-c45b-4e67-843c-5486b4fce470) | `<labelarea>The quick brown fox jumps over the lazy dog. The quick brown fox jumps over the lazy dog. The quick brown fox jumps over the lazy dog.</labelarea>` |
+| *Separator* | :heavy_check_mark: | ![separator](https://github.com/knime-mpicbg/rgg/assets/740926/4dbbaa4a-c2e5-4f01-976d-69452a73d394) | `<separator/>` |
+
 
 # Layout Components 
 | Element || Description | Minimal Example RGG-Code |

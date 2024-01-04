@@ -3,7 +3,7 @@
 | Element || Size | Screenshot | Minimal Example RGG-Code |
 | ---- | ---- | ---- | ---- | ---- |
 | *Bool* ||| no GUI | `<bool var="booleanValue"/>` |
-| *Checkbox* | :heavy_check_mark:|1| ![checkbox](https://github.com/knime-mpicbg/rgg/assets/740926/1590f6bc-966d-44ec-af4c-e141634bd352)|`<checkbox var="checkboxValue" label="Checkbox"/>`|
+| [*Checkbox*](Elements/Checkbox) | :heavy_check_mark:|1| ![checkbox](https://github.com/knime-mpicbg/rgg/assets/740926/1590f6bc-966d-44ec-af4c-e141634bd352)|`<checkbox var="checkboxValue" label="Checkbox"/>`|
 | *Combobox*  | :heavy_check_mark:|2|![combobox](https://github.com/knime-mpicbg/rgg/assets/740926/019e56dc-1f05-4f7c-a09b-004169ff60dc)| `<combobox var="comboboxValue" label="Combobbox" items="item 1,item2,item 3"/>` |
 | *Filechooser* ||3| ![filechooser](https://github.com/knime-mpicbg/rgg/assets/740926/dad9490d-94c0-43df-aea9-70dc6e66e27c) | `<filechooser var="selectedFile" label="Filechooser"/>` |
 | *Listbox* | :heavy_check_mark:|1| ![listbox](https://github.com/knime-mpicbg/rgg/assets/740926/14f22f50-18ba-4c26-83c6-07873077b282) | `listboxValues = c(<listbox label="Listbox" items="item 1,item 2,item 3"/>)` |
